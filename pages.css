@@ -1,0 +1,65 @@
+/* Case-study and Now pages. Colours come from --pc (light), --pd (mid), --pf (deep), --pa (tint) on <body>. */
+.page { background: var(--paper); color: var(--ink); }
+.page-header { display: flex; justify-content: space-between; align-items: center; padding: 26px var(--gutter); position: sticky; top: 0; z-index: 10; background: rgb(238 237 232 / .9); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+.page-header .pill-button.ghost { color: var(--ink); border-color: #b8b8b0; }
+.page-header .pill-button.ghost:hover { background: var(--pc); border-color: var(--pd); color: var(--pf); }
+.page main { padding: 0 var(--gutter); }
+
+.cs-hero { padding: clamp(40px, 6vw, 90px) 0 clamp(50px, 6vw, 90px); }
+.cs-title { font-weight: var(--display-weight); font-stretch: var(--display-stretch); letter-spacing: var(--display-tracking); text-transform: uppercase; line-height: .86; font-size: clamp(56px, 9.4vw, 170px); max-width: 11ch; }
+.cs-title::after { content: ""; display: block; width: 92px; height: 8px; border-radius: 4px; margin-top: 26px; background: linear-gradient(90deg, var(--pd), var(--pc)); }
+.cs-intro { display: grid; grid-template-columns: minmax(220px, 410px) minmax(0, 1fr); gap: clamp(30px, 6vw, 110px); margin-top: clamp(40px, 5vw, 70px); align-items: start; }
+.cs-meta { border-top: 1px solid #d3d2ca; }
+.cs-meta div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid #d3d2ca; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+.cs-meta dt { color: #8a8b83; }
+.cs-lead { font-size: clamp(26px, 2.7vw, 42px); line-height: 1.12; letter-spacing: -.03em; max-width: 19ch; }
+
+.cs-row { display: grid; grid-template-columns: minmax(220px, 410px) minmax(0, 1fr); gap: clamp(30px, 6vw, 110px); padding-bottom: clamp(50px, 6vw, 90px); }
+.cs-row > h2 { color: #8a8b83; font-size: 11px; text-transform: uppercase; letter-spacing: .08em; font-weight: 400; padding-top: 18px; }
+.cs-sum { border-top: 2px solid var(--ink); max-width: 760px; }
+.cs-sum div { display: grid; grid-template-columns: 120px 1fr; gap: 20px; padding: 18px 0; border-bottom: 1px solid #d3d2ca; }
+.cs-sum dt { color: #8a8b83; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; padding-top: 4px; }
+.cs-sum dd { font-size: 16px; line-height: 1.55; }
+.cs-sum a { border-bottom: 1px solid var(--pd); }
+.cs-sum a:hover { background: var(--pc); }
+
+.cs-cover { margin: 0 0 clamp(60px, 7vw, 110px) calc(410px + clamp(30px, 6vw, 110px)); }
+.cs-cover-art { position: relative; border-radius: 16px; padding: clamp(28px, 5vw, 70px); background: var(--pc); background-image: linear-gradient(#ffffff2e 1px, transparent 1px), linear-gradient(90deg, #ffffff2e 1px, transparent 1px); background-size: 64px 64px; box-shadow: 0 50px 80px -50px color-mix(in srgb, var(--pf) 70%, transparent); overflow: hidden; }
+.cs-cover-art svg { display: block; width: 100%; height: auto; border-radius: 10px; box-shadow: 0 30px 60px -30px #0007; transform: perspective(1400px) rotateX(4deg); }
+.cs-cover figcaption { margin-top: 14px; color: #8a8b83; font-size: 10px; text-transform: uppercase; letter-spacing: .06em; max-width: 60ch; }
+
+.cs-nums { background: var(--night); color: var(--paper); border-radius: 16px; padding: clamp(26px, 3vw, 40px); margin-bottom: clamp(60px, 7vw, 110px); background-image: radial-gradient(60% 120% at 0% 0%, color-mix(in srgb, var(--pc) 22%, transparent), transparent 60%); }
+.cs-nums > .mono { color: var(--pc); font-size: 11px; text-transform: uppercase; letter-spacing: .08em; padding-bottom: 16px; border-bottom: 1px solid #ffffff1c; }
+.cs-nums-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 28px; padding-top: 24px; }
+.cs-nums-grid b { display: block; font-weight: var(--display-weight); font-stretch: var(--display-stretch); letter-spacing: -.04em; font-size: clamp(40px, 4.4vw, 66px); line-height: 1; color: var(--paper); }
+.cs-nums-grid b.sm { font-size: clamp(18px, 1.6vw, 24px); letter-spacing: -.02em; font-weight: 600; font-stretch: 100%; margin-top: 8px; line-height: 1.2; }
+.cs-nums-grid span { display: block; margin-top: 8px; color: #b9bab3; font-size: 14px; }
+.cs-nums-grid.facts span.mono { color: #8d8e87; font-size: 10px; text-transform: uppercase; letter-spacing: .08em; }
+
+.cs-block { display: grid; grid-template-columns: minmax(220px, 410px) minmax(0, 1fr); gap: clamp(30px, 6vw, 110px); padding: 34px 0 40px; border-top: 1px solid #d3d2ca; }
+.cs-block h2 { font-size: 22px; font-weight: 600; letter-spacing: -.02em; }
+.cs-pts { display: grid; gap: 14px; max-width: 700px; }
+.cs-pts li { position: relative; padding-left: 26px; font-size: 16px; line-height: 1.6; }
+.cs-pts li::before { content: ""; position: absolute; left: 0; top: .55em; width: 10px; height: 10px; border-radius: 50%; background: var(--pc); box-shadow: inset 0 0 0 2px var(--pd); }
+.cs-text { display: grid; gap: 14px; max-width: 700px; font-size: 16px; line-height: 1.6; }
+.cs-block .tags .tag { color: var(--ink); border-color: var(--pd); background: var(--pa); }
+
+.cs-pager { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 50px 0 70px; }
+.cs-pager a { display: flex; flex-direction: column; gap: 10px; padding: 26px; border-radius: 16px; border: 1px solid #d3d2ca; transition: background .3s, border-color .3s, transform .3s var(--ease); }
+.cs-pager a:last-child { text-align: right; }
+.cs-pager a:hover { background: var(--pc); border-color: var(--pd); transform: translateY(-3px); }
+.cs-pager .mono { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; color: #8a8b83; }
+.cs-pager b { font-weight: var(--display-weight); font-stretch: var(--display-stretch); letter-spacing: -.04em; font-size: clamp(24px, 2.6vw, 40px); text-transform: uppercase; line-height: .95; }
+
+.page-footer { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; padding: 22px var(--gutter) 30px; border-top: 1px solid #d3d2ca; color: #8a8b83; font-size: 11px; text-transform: uppercase; letter-spacing: .06em; }
+.page-footer a:hover { color: var(--ink); }
+
+@media (max-width: 900px) {
+  .cs-intro, .cs-row, .cs-block { grid-template-columns: 1fr; gap: 24px; }
+  .cs-cover { margin-left: 0; }
+  .cs-sum div { grid-template-columns: 90px 1fr; gap: 12px; }
+  .cs-pager { grid-template-columns: 1fr; }
+  .cs-pager a:last-child { text-align: left; }
+  .page-header { padding: 18px 20px; }
+}
+@media (max-width: 900px) { .cs-title { font-size: clamp(40px, 12.5vw, 90px); overflow-wrap: anywhere; } }
